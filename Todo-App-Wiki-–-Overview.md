@@ -20,6 +20,6 @@
 - **Web UI**: Razor Pages front‑end consuming the API  
 
 ## Documentation Pages
-- [Architecture](Architecture.md) – Detailed layer breakdown  
-- [Getting Started](Getting-Started.md) – Setup and run instructions  
-- [API Endpoints](API-Endpoints.md) – Full endpoint reference
+- [[Architecture]]
+- [[Getting Started]]
+- [[API Endpoints]]
