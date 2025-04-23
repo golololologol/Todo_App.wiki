@@ -1,6 +1,5 @@
-# Todo App Wiki – Overview
 
-Todo App is a task‑management system built on a .NET layered architecture. It demonstrates:
+### Todo App is a task‑management system built on a .NET layered architecture. It demonstrates:
 - Multi‑layer separation: Domain, Infrastructure, Application, Web API, Web UI
 - CRUD operations for Users, Todo Lists, and Todo Tasks
 - Data persistence with Entity Framework Core and PostgreSQL
